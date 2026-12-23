@@ -1,0 +1,7 @@
+# Skin definitions must keep their original BOM and encoding.
+src/Xorsound-Dark/*.txt -text
+*.fbskin binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.zip binary
