@@ -29,6 +29,22 @@ Designed around iPhone 15 · Made for music lovers and large local libraries
 | [Xorsound-Dark-v0.4.6.zip](https://github.com/splastiq/xorsound-dark/raw/refs/heads/main/dist/Xorsound-Dark-v0.4.6.zip) | Skin, editable layout files, PNG assets, SVG references and build script |
 | [SHA-256 checksums](dist/SHA256SUMS.txt) | Verify the downloads |
 
+## Xorsound Debug — developer / diagnostic skin
+
+[![Download Debug](https://img.shields.io/badge/DOWNLOAD-DEBUG%20v0.1.3-76B2D3?style=for-the-badge&logo=apple&logoColor=101114)](https://github.com/splastiq/xorsound-dark/raw/refs/heads/main/dist/Xorsound-Debug-v0.1.3.fbskin)
+[![Debug source bundle](https://img.shields.io/badge/DEBUG-SOURCE%20ZIP-86878E?style=for-the-badge&logo=github)](https://github.com/splastiq/xorsound-dark/raw/refs/heads/main/dist/Xorsound-Debug-v0.1.3.zip)
+
+**A separate native skin for exploring the foobar2000 Mobile skin engine.** It is intentionally dense: 210 data probes, 11 action buttons, native/layered position and volume sliders, current/next artwork, and a PNG calibration image, all on one screen. Use it to inspect tag availability, audio properties, next-playing metadata, button states, rendering behaviour and slider alignment.
+
+| File | Description |
+| :--- | :--- |
+| **[Xorsound-Debug-v0.1.3.fbskin](https://github.com/splastiq/xorsound-dark/raw/refs/heads/main/dist/Xorsound-Debug-v0.1.3.fbskin)** | Install directly alongside Xorsound Dark |
+| [Xorsound-Debug-v0.1.3.zip](https://github.com/splastiq/xorsound-dark/raw/refs/heads/main/dist/Xorsound-Debug-v0.1.3.zip) | Editable source, reproducible packager and included skin |
+
+**v0.1.3:** corrected stretched button text and oval slider thumbs by drawing assets for the actual element dimensions, matching slider heights to their PNG canvases and applying the measured iPhone 15 calibration. Blank fields are probes, not proof of missing features. Tested on iPhone 15; other layouts are not independently verified.
+
+See the **[Xorsound Debug README](debug/README.md)** for all probe categories, action names, native-versus-layered geometry, build instructions and device observations. Debug can display private file paths and server addresses; redact them before posting screenshots.
+
 ## Features
 
 - **Artwork first** — large cover artwork with rounded corners and a minimal vinyl placeholder when no cover is available.

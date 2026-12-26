@@ -12,3 +12,9 @@ Maintain a real, installable foobar2000 Mobile `.fbskin`, **not** a static desig
 - Preserve the calibrated layered seek and volume bars, equal speaker spacing and Figma-derived secondary icons unless explicitly requested.
 - Check foobar2000 Mobile skin syntax before introducing new widget types or layout properties.
 - Keep screenshots labeled with the version captured, and update download links when publishing builds.
+
+## Xorsound Debug
+
+- Debug is a separate native diagnostic skin. Keep its artifacts and version separate from Xorsound Dark.
+- The editable Debug source and its standalone packager are in the versioned `dist/Xorsound-Debug-*.zip` bundle. See `debug/README.md` for the tested controls and data probes; preserve the calibrated `portrait-short` geometry.
+- Never treat empty probe values as proof that an API field is unsupported, and redact private paths or server addresses from public diagnostics.
